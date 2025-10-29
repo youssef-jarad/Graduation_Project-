@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+.registration-page-wrapper {
+    font-family: 'Poppins', sans-serif;
+    background-image: url('https://www.finews.ch/images/cache/2f3a5ed0b986ddefbf475e1408513cc9_w500_h300_cp.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: overlay;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.registration-page-wrapper .text-center {
+    color: #ffffff !important;
+}
+
+.container {
+    background: rgba(20, 20, 20, 0.1) !important;
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 12px !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    padding: 2.5rem !important;
+    color: #ffffff;
+}
+
+.form-control {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 8px !important;
+    color: #ffffff !important;
+    font-size: 1rem;
+    padding: 12px 15px !important;
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(1px);
+}
+
+.form-control::placeholder {
+    color: #cccccc !important;
+    opacity: 0.8;
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.1) !important;
+    color: #ffffff !important;
+    border-color: rgba(255, 255, 255, 0.6) !important;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1) !important;
+    outline: none !important;
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, #4A90E2 0%, #F472B6 100%) !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 12px !important;
+    font-size: 1.1rem !important;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    background: linear-gradient(90deg, #4A90E2 0%, #F472B6 100%) !important;
+}
+
+.btn-primary:disabled {
+    background: #555 !important;
+    border-color: #555 !important;
+    opacity: 0.7;
+}
+
+.mt-4 p {
+    color: #d1d1d1 !important;
+    font-size: 0.9rem;
+}
+
+.text-primary {
+    color: #60A5FA !important;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.text-primary:hover {
+    text-decoration: underline;
+    color: #F472B6 !important;
+}
+
+.alert-danger {
+    background-color: rgba(220, 53, 69, 0.2) !important;
+    border-color: rgba(220, 53, 69, 0.4) !important;
+    color: #f8d7da !important;
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border-radius: 8px !important;
+}
